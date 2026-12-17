@@ -1,0 +1,6 @@
+@import "tailwindcss";
+
+@theme {
+  --color-brand: #E58411;
+  --font-sans: "Outfit", sans-serif;
+}

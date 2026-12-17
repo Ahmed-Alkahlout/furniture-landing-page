@@ -1,0 +1,332 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Panto - Furniture Landing Page</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <link href="./dist/output.css" rel="stylesheet">
+</head>
+<body class="font-sans text-gray-900">
+
+  <!-- قسم الهيرو -->
+  <section class="relative min-h-screen text-white">
+
+    <!-- صورة الخلفية -->
+    <img src="./images/hero-bg.png"
+         alt=""
+         class="absolute inset-0 w-full h-full object-cover object-bottom">
+
+    <!-- طبقة سودا عشان النص يبين -->
+    <div class="absolute inset-0 bg-black/40"></div>
+
+    <!-- المحتوى فوق الصورة -->
+    <div class="relative max-w-6xl mx-auto px-6">
+
+      <!-- الهيدر -->
+      <header class="flex items-center justify-between py-6">
+        <a href="#" class="text-xl font-semibold">Panto</a>
+
+        <!-- القائمة بتختفي عالموبايل -->
+        <nav class="hidden md:block">
+          <ul class="flex gap-8 text-sm">
+            <li><a href="#">Furniture</a></li>
+            <li><a href="#">Shop</a></li>
+            <li><a href="#">About Us</a></li>
+            <li><a href="#">Contact</a></li>
+          </ul>
+        </nav>
+
+        <!-- السلة -->
+        <a href="#" class="text-sm">Cart <span class="bg-brand rounded-full px-2 text-xs">0</span></a>
+      </header>
+
+      <!-- العنوان والبحث -->
+      <div class="max-w-2xl mx-auto text-center pt-16 md:pt-24">
+        <h1 class="text-4xl md:text-5xl lg:text-6xl font-semibold">
+          Make Your Interior More Minimalistic &amp; Modern
+        </h1>
+        <p class="mt-6 text-gray-200">
+          Turn your room with Panto into a lot more minimalist and modern with ease and speed
+        </p>
+
+        <!-- البحث -->
+        <form class="flex max-w-sm mx-auto mt-8 bg-white/20 rounded-full p-1">
+          <input type="search" placeholder="Search furniture"
+                 class="w-full bg-transparent px-4 text-sm placeholder:text-gray-300 outline-none">
+          <button type="submit" class="bg-brand rounded-full px-4 py-2 text-sm">Go</button>
+        </form>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- قسم Why Choosing Us -->
+  <section class="max-w-6xl mx-auto px-6 py-16">
+    <!-- عمود واحد عالموبايل، و4 أعمدة عالديسكتوب -->
+    <div class="grid grid-cols-1 md:grid-cols-4 gap-8 items-start">
+
+      <h2 class="text-3xl font-semibold">Why Choosing Us</h2>
+
+      <div>
+        <h3 class="font-semibold">Luxury facilities</h3>
+        <p class="mt-3 text-sm text-gray-600">
+          The advantage of hiring a workspace with us is that gives you comfortable service and all-around facilities.
+        </p>
+        <a href="#" class="inline-block mt-3 text-xs text-brand">More Info →</a>
+      </div>
+
+      <div>
+        <h3 class="font-semibold">Affordable Price</h3>
+        <p class="mt-3 text-sm text-gray-600">
+          You can get a workspace of the highest quality at an affordable price and still enjoy the facilities that are only here.
+        </p>
+        <a href="#" class="inline-block mt-3 text-xs text-brand">More Info →</a>
+      </div>
+
+      <div>
+        <h3 class="font-semibold">Many Choices</h3>
+        <p class="mt-3 text-sm text-gray-600">
+          We provide many unique work space choices so that you can choose the workspace to your liking.
+        </p>
+        <a href="#" class="inline-block mt-3 text-xs text-brand">More Info →</a>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- قسم Best Selling Product -->
+  <section class="bg-gray-100 py-16">
+    <div class="max-w-6xl mx-auto px-6">
+
+      <h2 class="text-3xl font-semibold text-center">Best Selling Product</h2>
+
+      <!-- التبويبات -->
+      <div class="flex justify-center gap-2 mt-6 text-sm">
+        <button class="bg-white rounded-full px-4 py-1">Chair</button>
+        <button class="rounded-full px-4 py-1 text-gray-600">Beds</button>
+        <button class="rounded-full px-4 py-1 text-gray-600">Sofa</button>
+        <button class="rounded-full px-4 py-1 text-gray-600">Lamp</button>
+      </div>
+
+      <!-- الكروت: 1 عالموبايل، 2 عالتابلت، 4 عالديسكتوب -->
+      <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6 mt-10">
+
+        <!-- كرت 1 -->
+        <article class="bg-white rounded-2xl overflow-hidden">
+          <img src="./images/chair-1.png" alt="" class="w-full h-56 object-contain">
+          <div class="p-4">
+            <p class="text-xs text-gray-500">Chair</p>
+            <h3 class="font-semibold">Sakarias Armchair</h3>
+            <p class="text-orange-400 text-sm">★★★★★</p>
+            <div class="flex items-center justify-between mt-4">
+              <span class="font-semibold">$392</span>
+              <button class="bg-slate-900 text-white rounded-full size-9" aria-label="Add Sakarias Armchair to cart">+</button>
+            </div>
+          </div>
+        </article>
+
+        <!-- كرت 2 -->
+        <article class="bg-white rounded-2xl overflow-hidden">
+          <img src="./images/chair-2.png" alt="" class="w-full h-56 object-contain">
+          <div class="p-4">
+            <p class="text-xs text-gray-500">Chair</p>
+            <h3 class="font-semibold">Baltsar Chair</h3>
+            <p class="text-orange-400 text-sm">★★★★★</p>
+            <div class="flex items-center justify-between mt-4">
+              <span class="font-semibold">$299</span>
+              <button class="bg-slate-900 text-white rounded-full size-9" aria-label="Add Baltsar Chair to cart">+</button>
+            </div>
+          </div>
+        </article>
+
+        <!-- كرت 3 -->
+        <article class="bg-white rounded-2xl overflow-hidden">
+          <img src="./images/chair-3.png" alt="" class="w-full h-56 object-contain">
+          <div class="p-4">
+            <p class="text-xs text-gray-500">Chair</p>
+            <h3 class="font-semibold">Anjay Chair</h3>
+            <p class="text-orange-400 text-sm">★★★★★</p>
+            <div class="flex items-center justify-between mt-4">
+              <span class="font-semibold">$519</span>
+              <button class="bg-slate-900 text-white rounded-full size-9" aria-label="Add Anjay Chair to cart">+</button>
+            </div>
+          </div>
+        </article>
+
+        <!-- كرت 4 -->
+        <article class="bg-white rounded-2xl overflow-hidden">
+          <img src="./images/chair-4.png" alt="" class="w-full h-56 object-contain">
+          <div class="p-4">
+            <p class="text-xs text-gray-500">Chair</p>
+            <h3 class="font-semibold">Nyantuy Chair</h3>
+            <p class="text-orange-400 text-sm">★★★★★</p>
+            <div class="flex items-center justify-between mt-4">
+              <span class="font-semibold">$921</span>
+              <button class="bg-slate-900 text-white rounded-full size-9" aria-label="Add Nyantuy Chair to cart">+</button>
+            </div>
+          </div>
+        </article>
+
+      </div>
+
+      <!-- View All -->
+      <div class="text-center mt-10">
+        <a href="#" class="text-sm text-brand">View All →</a>
+      </div>
+
+    </div>
+  </section>
+
+    <!-- قسم Experiences -->
+  <section class="max-w-6xl mx-auto px-6 py-16">
+    <div class="grid grid-cols-1 md:grid-cols-2 gap-10 items-center">
+
+      <img src="./images/room-1.jpg"
+           alt=""
+           class="w-full h-72 object-cover rounded-2xl shadow-lg">
+
+      <div>
+        <p class="text-xs tracking-widest text-brand">EXPERIENCES</p>
+        <h2 class="text-3xl font-semibold mt-3">We Provide You The Best Experience</h2>
+        <p class="mt-4 text-sm text-gray-600">
+          You don't have to worry about the result because all of these interiors are made by people who are professionals in their fields with an elegant and luxurious style and with premium quality materials
+        </p>
+        <a href="#" class="inline-block mt-4 text-xs text-brand">More Info →</a>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- قسم Materials -->
+  <section class="max-w-6xl mx-auto px-6 py-16">
+    <div class="grid grid-cols-1 md:grid-cols-2 gap-10 items-center">
+
+      <div>
+        <p class="text-xs tracking-widest text-brand">MATERIALS</p>
+        <h2 class="text-3xl font-semibold mt-3">Very Serious Materials For Making Furniture</h2>
+        <p class="mt-4 text-sm text-gray-600">
+          Because Panto was very serious about designing furniture for our environment, using a very expensive and famous capital but at a relatively low price
+        </p>
+        <a href="#" class="inline-block mt-4 text-xs text-brand">More Info →</a>
+      </div>
+
+      <!-- صورتين -->
+      <div class="grid grid-cols-2 gap-4">
+        <img src="./images/room-2.jpg"
+             alt=""
+             class="w-full h-64 object-cover rounded-2xl shadow-lg">
+        <img src="./images/room-3.jpg"
+             alt=""
+             class="w-full h-64 object-cover rounded-2xl shadow-lg">
+      </div>
+
+    </div>
+  </section>
+
+    <!-- قسم Testimonials -->
+  <section class="max-w-6xl mx-auto px-6 py-16">
+
+    <div class="text-center">
+      <p class="text-xs tracking-widest text-brand">TESTIMONIALS</p>
+      <h2 class="text-3xl font-semibold mt-2">Our Client Reviews</h2>
+    </div>
+
+    <!-- 1 عالموبايل، 3 عالديسكتوب -->
+    <div class="grid grid-cols-1 md:grid-cols-3 gap-6 mt-10">
+
+      <!-- كرت 1 -->
+      <article class="relative h-80 rounded-2xl overflow-hidden shadow-lg">
+        <img src="./images/review-1.jpg" alt="" class="w-full h-full object-cover">
+        <div class="absolute bottom-4 left-4 right-4 bg-white rounded-xl p-4 text-center">
+          <h3 class="font-semibold text-sm">Bang Upin</h3>
+          <p class="text-xs text-gray-500">Pedagang Asongan</p>
+          <p class="mt-3 text-xs text-gray-700">"Terimakasih banyak, kini ruanganku menjadi lebih mewah dan terlihat mahal!"</p>
+          <p class="mt-2 text-orange-400 text-sm">★★★★☆</p>
+        </div>
+      </article>
+
+      <!-- كرت 2 -->
+      <article class="relative h-80 rounded-2xl overflow-hidden shadow-lg">
+        <img src="./images/review-2.jpg" alt="" class="w-full h-full object-cover">
+        <div class="absolute bottom-4 left-4 right-4 bg-white rounded-xl p-4 text-center">
+          <h3 class="font-semibold text-sm">Ibuk Sukijan</h3>
+          <p class="text-xs text-gray-500">Ibu Rumah Tangga</p>
+          <p class="mt-3 text-xs text-gray-700">"Makasih Panto, aku sekarang berasa tinggal di apartment karena barang-barang yang terlihat mewah"</p>
+          <p class="mt-2 text-orange-400 text-sm">★★★★☆</p>
+        </div>
+      </article>
+
+      <!-- كرت 3 -->
+      <article class="relative h-80 rounded-2xl overflow-hidden shadow-lg">
+        <img src="./images/review-3.jpg" alt="" class="w-full h-full object-cover">
+        <div class="absolute bottom-4 left-4 right-4 bg-white rounded-xl p-4 text-center">
+          <h3 class="font-semibold text-sm">Mpok Ina</h3>
+          <p class="text-xs text-gray-500">Karyawan Swasta</p>
+          <p class="mt-3 text-xs text-gray-700">"Sangat terjangkau untuk kantong saya yang tidak terlalu banyak"</p>
+          <p class="mt-2 text-orange-400 text-sm">★★★★☆</p>
+        </div>
+      </article>
+
+    </div>
+  </section>
+
+  <!-- الفوتر -->
+  <footer class="bg-gray-100">
+    <div class="max-w-6xl mx-auto px-6 py-12">
+
+      <!-- عمود عالموبايل، 4 أعمدة عالديسكتوب -->
+      <div class="grid grid-cols-1 md:grid-cols-4 gap-8">
+
+        <div>
+          <a href="#" class="text-xl font-semibold">Panto</a>
+          <p class="mt-4 text-sm text-gray-600">
+            The advantage of hiring a workspace with us is that gives you comfortable service and all-around facilities.
+          </p>
+        </div>
+
+        <div>
+          <h3 class="text-sm text-brand">Services</h3>
+          <ul class="mt-4 space-y-2 text-sm">
+            <li><a href="#">Email Marketing</a></li>
+            <li><a href="#">Campaigns</a></li>
+            <li><a href="#">Branding</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h3 class="text-sm text-brand">Furniture</h3>
+          <ul class="mt-4 space-y-2 text-sm">
+            <li><a href="#">Beds</a></li>
+            <li><a href="#">Chair</a></li>
+            <li><a href="#">All</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h3 class="text-sm text-brand">Follow Us</h3>
+          <ul class="mt-4 space-y-2 text-sm">
+            <li><a href="#">Facebook</a></li>
+            <li><a href="#">Twitter</a></li>
+            <li><a href="#">Instagram</a></li>
+          </ul>
+        </div>
+
+      </div>
+
+      <!-- السطر الأخير -->
+      <div class="flex flex-col gap-3 md:flex-row md:justify-between mt-12 text-sm text-gray-500">
+        <p>Copyright © 2026</p>
+        <div class="flex gap-6">
+          <a href="#">Terms &amp; Conditions</a>
+          <a href="#">Privacy Policy</a>
+        </div>
+      </div>
+
+    </div>
+  </footer>
+
+</body>
+</html>
